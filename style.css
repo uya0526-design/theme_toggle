@@ -1,0 +1,43 @@
+:root {
+    --bg: white;
+    --text: black;
+    --toggle-bar: lightblue;
+    --toggle-knob: lightcoral;
+    --transform-x: 5px;
+    --transition-duration: 0.5s;
+}
+.dark {
+    --bg: black;
+    --text: white;
+    --toggle-bar: darkblue;
+    --toggle-knob: darkred;
+    --transform-x: 155px;
+    --transition-duration: 0.5s;
+}
+body {
+    background-color: var(--bg);
+    color: var(--text);
+    transition: background-color var(--transition-duration) ease-in-out, color var(--transition-duration) ease-in-out;
+}
+#toggle-switch {
+    display: none;
+}
+#toggle-bar {
+    display: block;
+    width: 200px;
+    height: 50px;
+    background-color: var(--toggle-bar);
+    border-radius: 25px;
+    position: relative;
+}
+#toggle-knob {
+    display: block;
+    width: 40px;
+    height: 40px;
+    background-color: var(--toggle-knob);
+    border-radius: 50%;
+    position: absolute;
+    top: 5px;
+    transform: translateX(var(--transform-x));
+    transition: transform var(--transition-duration) ease-in-out;
+}
